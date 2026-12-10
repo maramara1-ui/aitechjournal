@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aitechjournal.co.kr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-1.jpg</image:loc>
+      <image:title>휴머노이드에 제조업이 베팅했다…로브로스 350억 시리즈B 마무리</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-2.jpg</image:loc>
+      <image:title>반도체 수출 비중 첫 50% 돌파…AI 인프라가 바꾼 수출 지형</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-3.jpg</image:loc>
+      <image:title>올리브영 물류센터에 ‘AI 워커’…국산 휴머노이드, 양산 라인으로</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-4.jpg</image:loc>
+      <image:title>구동기가 원가 60%…휴머노이드 ‘몸값’ 낮추는 부품 경쟁</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-5.jpg</image:loc>
+      <image:title>데이터센터 계획 276GW인데…전력·인허가가 AI의 병목</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-6.jpg</image:loc>
+      <image:title>퓨리오사 3.8조·리벨리온 3.4조…K-NPU, ‘밸류’에서 ‘양산’으로</image:title>
+    </image:image>
+  </url>
+</urlset>

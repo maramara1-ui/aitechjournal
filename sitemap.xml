@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aitechjournal.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-9.jpg</image:loc>
+      <image:title>‘모두의 AI’ 15일 출시…정부, 20만 GPU·프런티어 모델로 서비스 강국 노린다</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://aitechjournal.co.kr/images/ai-8.jpg</image:loc>
       <image:title>피지컬 AI 상용화 앞당기려면…안전인증·사고 책임 법제 손질</image:title>

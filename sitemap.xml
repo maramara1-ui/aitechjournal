@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aitechjournal.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-8.jpg</image:loc>
+      <image:title>피지컬 AI 상용화 앞당기려면…안전인증·사고 책임 법제 손질</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://aitechjournal.co.kr/images/ai-7.jpg</image:loc>
       <image:title>세무도 데이터로…중소 제조기업 성실신고의 조건</image:title>

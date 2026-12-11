@@ -9,4 +9,4 @@ Allow: /
 
 Sitemap: https://aitechjournal.co.kr/sitemap.xml
 
-#DaumWebMasterTool:3486ed036afcda5919037d545b203e4f054f337cf1ca005a2810ffe9c465b7
+#DaumWebMasterTool:3486ed036afcda5919037d545b203e4f054f337cf1ca005a2810ffe9c465b7:uEwY9d4V/BGPkzpGIDivrQ==

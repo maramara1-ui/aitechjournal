@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-14.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-14.jpg</image:loc>
+      <image:title>중기 AX 공약 비교…‘공짜 AI’에서 ‘일체형 협동조합’까지</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-13.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>

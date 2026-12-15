@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-15.jpg</image:loc>
+      <image:title>‘공장 전체가 하나의 로봇’…KAIST·SKAI, 자율 제조 피지컬 AI 첫판</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-14.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>

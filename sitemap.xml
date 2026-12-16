@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-17.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-17.jpg</image:loc>
+      <image:title>국산 AI반도체에 내년 4,256억 원…성능 인증 &apos;K-Perf TTA Verified&apos; 출범</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-16.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>

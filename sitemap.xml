@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-18.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-18.jpg</image:loc>
+      <image:title>네이버, 개인 AI 에이전트 &apos;버드&apos; 출시…검색·예약·결제 한 대화창에서</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-17.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>

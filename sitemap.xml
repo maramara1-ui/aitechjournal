@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-19.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-19.jpg</image:loc>
+      <image:title>삼성전자, 美 텍사스 투자 1,330억 달러로 확대…2nm 이하 팹 3곳 더 짓는다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-18.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>

@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-20.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-20.jpg</image:loc>
+      <image:title>구글, 보안 특화 AI &apos;제미나이 티타늄&apos; 공개…취약점 찾고 패치까지 쓴다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-19.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>

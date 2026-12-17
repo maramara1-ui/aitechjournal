@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-21.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-21.jpg</image:loc>
+      <image:title>AI 가속기 기판 공급난…삼성전기 6.8조·LG이노텍 3조 증설 본격화</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-20.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>

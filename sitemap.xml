@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-23.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-23.jpg</image:loc>
+      <image:title>SK하이닉스, 차세대 HBM 설계 플랫폼 &apos;STCO&apos; 공개…AI 서비스별 최적 메모리 가린다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-22.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>

@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-31.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-31.jpg</image:loc>
+      <image:title>美 상원, 대중 AI 반도체 수출통제 4법 만장일치 통과…하원 21일 표결</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-30.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>

@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-30.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-30.jpg</image:loc>
+      <image:title>LG전자, 메타와 인스타그램 전용 반도체 개발…내년 하반기 목표</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-29.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>

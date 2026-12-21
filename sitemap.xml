@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-32.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-32.jpg</image:loc>
+      <image:title>삼성 500단 1.5Tb vs 솔리다임 240단 2.5Tb…낸드 &apos;용량 전쟁&apos;</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-31.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>

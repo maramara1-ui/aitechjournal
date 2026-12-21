@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-33.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-33.jpg</image:loc>
+      <image:title>피지컬 AI 얼라이언스 490곳…정부, 데이터 가이드라인 초안 공개</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-32.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>

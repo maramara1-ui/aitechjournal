@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-37.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-37.jpg</image:loc>
+      <image:title>엔비디아 멈춘 사이…中 빅테크, 인텔 AI칩 200만 개 구매 약정</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-36.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>

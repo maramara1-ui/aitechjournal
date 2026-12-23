@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-38.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-38.jpg</image:loc>
+      <image:title>국산 AI반도체, 금융권서 승부수…BNK 퓨리오사AI NPU 도입·KB는 리벨리온 GPU팜</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-37.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>

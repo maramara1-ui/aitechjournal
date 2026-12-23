@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-40.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-40.jpg</image:loc>
+      <image:title>맞춤형 AI 칩 출하량, 내년 처음 GPU 넘는다…구글 HBM 수요 3배</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-39.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>

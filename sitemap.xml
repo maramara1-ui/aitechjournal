@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-44.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-44.jpg</image:loc>
+      <image:title>삼성전자, 엑시노스 2700 상세 공개…NPU 성능 33%·전력효율 50% 개선</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-43.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>

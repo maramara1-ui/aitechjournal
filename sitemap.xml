@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-45.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-45.jpg</image:loc>
+      <image:title>뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-44.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>

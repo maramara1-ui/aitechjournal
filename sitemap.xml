@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-50.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-50.jpg</image:loc>
+      <image:title>SK하이닉스, HBM4E 8단 세계 첫 양산…&quot;전력 효율 20% 개선&quot;</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-49.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

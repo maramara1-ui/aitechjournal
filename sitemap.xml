@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-51.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-51.jpg</image:loc>
+      <image:title>정부, 재난안전 CCTV 학습데이터 9만4,000장 무료 개방…&apos;AICCTV포털&apos; 28일 개통</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-50.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

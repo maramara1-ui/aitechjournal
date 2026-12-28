@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-54.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-54.jpg</image:loc>
+      <image:title>GPU 위에 D램을 바로 쌓는다…삼성·SK하이닉스, 차세대 &apos;3D 적층 D램&apos; 경쟁</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-53.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>

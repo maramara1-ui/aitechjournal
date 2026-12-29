@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-57.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-57.jpg</image:loc>
+      <image:title>HBM 없이 LLM 추론…하이퍼엑셀, 삼성 4나노 AI칩 내년 3분기 양산</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-56.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>

@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-56.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-56.jpg</image:loc>
+      <image:title>카카오, AI 에이전트 &apos;하츠&apos; 비공개 테스트…카톡 안에서 두 손가락으로 부른다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-55.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>

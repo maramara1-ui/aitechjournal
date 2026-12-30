@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-61.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-61.jpg</image:loc>
+      <image:title>정부 4조6,450억 출자 &apos;프론티어AI&apos; 내년 7월 출범…GPU 3만3,000장 배분</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-60.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>

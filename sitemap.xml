@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-60.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-60.jpg</image:loc>
+      <image:title>오라클, 브로드컴서 21조원 빌려 오픈AI 자체 칩 산다…엔비디아 독점 흔드나</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-59.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>

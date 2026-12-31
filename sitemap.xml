@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-64.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-64.jpg</image:loc>
+      <image:title>딥엑스·리벨리온, 엔비디아에 도전장…국산 NPU 양산·수출 궤도</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-63.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>

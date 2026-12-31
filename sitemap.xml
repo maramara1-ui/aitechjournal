@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-63.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-63.jpg</image:loc>
+      <image:title>SK하이닉스, CES 2027서 &apos;연산·공유·기억&apos; AI 메모리 공개…HBM4E·MARS·HBF 총출동</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-62.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>

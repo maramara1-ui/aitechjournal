@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://aitechjournal.co.kr/articles/ai-67.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aitechjournal.co.kr/images/ai-67.jpg</image:loc>
+      <image:title>200t 초고압 변압기 24시간 가동…AI 데이터센터가 키운 &apos;전력 인프라 특수&apos;</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://aitechjournal.co.kr/articles/ai-66.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
